@@ -1,0 +1,240 @@
+2026-04-16 13:32:15
+Array
+(
+    [nama_get] => 
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => Pelanggan
+    [meja_get] => 
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 0
+    [cart_data] => [{"nama":"kentang","harga":20000,"qty":4}]
+    [cart_count] => 1
+)
+
+
+2026-04-16 13:32:30
+Array
+(
+    [nama_get] => 
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => Pelanggan
+    [meja_get] => 
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 0
+    [cart_data] => [{"nama":"kentang","harga":20000,"qty":3}]
+    [cart_count] => 1
+)
+
+
+2026-04-16 13:53:25
+Array
+(
+    [nama_get] => ass
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => ass
+    [meja_get] => 12
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 12
+    [cart_data] => [{"id":"25","nama":"kentang","harga":20000,"qty":2}]
+    [cart_count] => 1
+)
+
+
+2026-04-16 13:53:50
+Array
+(
+    [nama_get] => 12
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => 12
+    [meja_get] => 12
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 12
+    [cart_data] => [{"id":"25","nama":"kentang","harga":20000,"qty":3}]
+    [cart_count] => 1
+)
+
+
+2026-04-16 22:06:17
+Array
+(
+    [nama_get] => ACIM
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => ACIM
+    [meja_get] => 12
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 12
+    [cart_data] => [{"id":"25","nama":"kentang","harga":20000,"qty":2}]
+    [cart_count] => 1
+)
+
+
+2026-04-16 22:09:03
+Array
+(
+    [nama_get] => acim
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => acim
+    [meja_get] => 21
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 21
+    [cart_data] => [{"id":"26","nama":"americano","harga":25000,"qty":1},{"id":"28","nama":"kentang","harga":25000,"qty":1},{"id":"29","nama":"roti bakar","harga":25000,"qty":1}]
+    [cart_count] => 3
+)
+
+
+2026-04-16 22:09:13
+Array
+(
+    [nama_get] => acim
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => acim
+    [meja_get] => 21
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 21
+    [cart_data] => [{"id":"26","nama":"americano","harga":25000,"qty":1},{"id":"28","nama":"kentang","harga":25000,"qty":1},{"id":"29","nama":"roti bakar","harga":25000,"qty":1}]
+    [cart_count] => 3
+)
+
+
+2026-04-16 22:09:20
+Array
+(
+    [nama_get] => acim
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => acim
+    [meja_get] => 21
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 21
+    [cart_data] => [{"id":"26","nama":"americano","harga":25000,"qty":1},{"id":"28","nama":"kentang","harga":25000,"qty":1},{"id":"29","nama":"roti bakar","harga":25000,"qty":1}]
+    [cart_count] => 3
+)
+
+
+2026-04-16 23:03:44
+Array
+(
+    [nama_get] => imngsal
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => imngsal
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":5}]
+    [cart_count] => 1
+)
+
+
+2026-04-17 00:02:06
+Array
+(
+    [nama_get] => a
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => a
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":1}]
+    [cart_count] => 1
+)
+
+
+2026-04-17 00:02:29
+Array
+(
+    [nama_get] => a
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => a
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":1}]
+    [cart_count] => 1
+)
+
+
+2026-04-17 00:04:15
+Array
+(
+    [nama_get] => a
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => a
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":1}]
+    [cart_count] => 1
+)
+
+
+2026-04-17 00:04:17
+Array
+(
+    [nama_get] => a
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => a
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":1}]
+    [cart_count] => 1
+)
+
+
+2026-04-17 00:05:16
+Array
+(
+    [nama_get] => a
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => a
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":1}]
+    [cart_count] => 1
+)
+
+
+2026-04-17 00:05:17
+Array
+(
+    [nama_get] => a
+    [nama_post] => 
+    [nama_session] => 
+    [nama_final] => a
+    [meja_get] => 2
+    [meja_post] => 
+    [meja_session] => 
+    [meja_final] => 2
+    [cart_data] => [{"id":"30","nama":"milo","harga":8000,"qty":1}]
+    [cart_count] => 1
+)
+
+

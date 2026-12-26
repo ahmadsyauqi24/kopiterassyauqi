@@ -1,0 +1,436 @@
+/* ============================================================
+   KOPITERAS — CUSTOMER MENU UI (Bubbly & Glassy)
+   ============================================================ */
+
+:root {
+    --primary: #4e2c1c; /* Espresso Dark */
+    --accent: #8b4b2b; /* Coffee Brown */
+    --accent-light: #c07a4b; /* Highlight */
+    --gold: #d4a373; /* Golden Latte */
+    --cream: #f7f3ef; /* Creamy Silk */
+    --glass: rgba(255, 255, 255, 0.7);
+    --shadow: 0 8px 32px rgba(0,0,0,0.08);
+    --radius-bubble: 40px;
+    --radius-card: 24px;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #f7f3ef 0%, #efe1d0 100%);
+    background-attachment: fixed;
+    font-family: var(--font-body);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.main-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-bottom: 100px;
+}
+
+/* --- HEADER SECTION --- */
+.header-section {
+    padding: 15px 20px;
+    background: rgba(247, 243, 239, 0.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+}
+
+/* Baris Atas: Tombol Back + Brand Title */
+.top-nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-back-glass {
+    background: var(--glass);
+    padding: 8px 12px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.8rem;
+    border: 1px solid rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.btn-back-glass:hover {
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--primary);
+}
+
+.brand-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin: 0;
+    text-align: right;
+}
+
+/* Baris Input (Nama & Meja) */
+.info-row {
+    display: flex;
+    gap: 10px;
+}
+
+.input-bubble {
+    background: #fff;
+    border-radius: 15px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #eee;
+    flex: 2;
+}
+
+.table-input { 
+    flex: 1; 
+}
+
+.input-bubble input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 0.85rem;
+    background: transparent;
+    font-family: var(--font-body);
+}
+
+.input-bubble input:focus {
+    border: none;
+    outline: none;
+}
+
+.icon-gold { 
+    color: var(--gold); 
+}
+
+/* --- SEARCH BUBBLE --- */
+.search-wrapper {
+    width: 100%;
+}
+
+.search-wrapper .search-bubble {
+    background: var(--accent);
+    border-radius: 15px;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bubble input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    width: 100%;
+    font-size: 0.9rem;
+    font-family: var(--font-body);
+}
+
+.search-bubble input::placeholder { 
+    color: rgba(255,255,255,0.6); 
+}
+
+.search-bubble input:focus {
+    outline: none;
+}
+
+/* --- CATEGORY TABS --- */
+.category-tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    scrollbar-width: none;
+}
+
+.category-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.cat-btn {
+    border: none;
+    background: #fff;
+    padding: 8px 18px;
+    border-radius: var(--radius-bubble);
+    white-space: nowrap;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #777;
+    transition: all 0.3s;
+    border: 1px solid #eee;
+    font-family: var(--font-body);
+    cursor: pointer;
+}
+
+.cat-btn.active {
+    background: var(--gold);
+    color: #fff;
+    border-color: var(--gold);
+    box-shadow: 0 4px 12px rgba(212, 163, 115, 0.3);
+}
+
+/* --- MENU LIST & ITEMS --- */
+#menuList {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-item-bubble {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-card);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid rgba(255,255,255,0.5);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.menu-item-bubble:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 36px rgba(0,0,0,0.12);
+}
+
+.menu-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 18px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu-info { 
+    flex: 1; 
+}
+
+.menu-name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--primary);
+    margin-bottom: 2px;
+    font-family: var(--font-heading);
+}
+
+.menu-price {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.menu-category {
+    color: #999;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 3px;
+}
+
+/* --- QTY CONTROLS --- */
+.menu-actions {
+    display: flex;
+    align-items: center;
+    min-width: 100px;
+}
+
+.qty-control {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 12px;
+    padding: 4px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.btn-qty {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.btn-qty.minus { 
+    background: #f5f5f5; 
+    color: #999; 
+}
+
+.btn-qty.plus { 
+    background: var(--accent); 
+    color: #fff; 
+}
+
+.btn-qty:hover {
+    opacity: 0.8;
+}
+
+.btn-qty:active { 
+    transform: scale(0.95); 
+}
+
+.qty-number {
+    padding: 0 12px;
+    font-weight: 700;
+    min-width: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* BADGE HABIS */
+.badge.bg-danger {
+    background: #e74c3c !important;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+/* --- BOTTOM ORDER BAR (DIPERBAIKI) --- */
+.order-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(78, 44, 28, 0.95);
+    backdrop-filter: blur(15px);
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2000;
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.15);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.total-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.total-info .total-label {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.total-info .total-price {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    font-family: var(--font-heading);
+}
+
+.btn-pesan-bubble {
+    background: var(--gold);
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: var(--radius-bubble);
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    cursor: pointer;
+    font-family: var(--font-body);
+}
+
+.btn-pesan-bubble:hover { 
+    transform: scale(1.02); 
+    background: #fff; 
+    color: var(--accent); 
+}
+
+.btn-pesan-bubble:active { 
+    transform: scale(0.98); 
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 480px) {
+    .brand-title { 
+        font-size: 1.3rem; 
+    }
+    
+    .menu-name { 
+        font-size: 0.9rem; 
+    }
+    
+    .menu-item-bubble { 
+        flex-wrap: wrap; 
+    }
+    
+    .menu-img { 
+        width: 60px; 
+        height: 60px; 
+    }
+    
+    .menu-actions { 
+        width: 100%; 
+        margin-top: 10px; 
+        border-top: 1px dashed #ddd; 
+        padding-top: 10px; 
+        justify-content: flex-end;
+    }
+    
+    .btn-pesan-bubble {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+    
+    .total-price {
+        font-size: 1.1rem;
+    }
+}
+
+/* EMPTY STATE */
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: #888;
+}
+
+.empty-state i {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: #ccc;
+}

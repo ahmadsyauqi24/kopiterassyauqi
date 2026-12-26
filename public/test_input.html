@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Pemesanan</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h2>Form Test Pemesanan</h2>
+    
+    <form action="<?= base_url('admin/simpan_pesanan') ?>" method="POST">
+        <div>
+            <label>Nama Pelanggan:</label>
+            <input type="text" name="nama_pelanggan" value="Budi Test" required>
+        </div>
+        <div>
+            <label>Nomor Meja:</label>
+            <input type="number" name="meja" value="5" required>
+        </div>
+        <div>
+            <label>Total:</label>
+            <input type="number" name="total" value="50000" required>
+        </div>
+        
+        <h3>Item 1</h3>
+        <input type="hidden" name="items[0][id]" value="1">
+        <input type="hidden" name="items[0][qty]" value="2">
+        
+        <h3>Item 2</h3>
+        <input type="hidden" name="items[1][id]" value="2">
+        <input type="hidden" name="items[1][qty]" value="1">
+        
+        <button type="submit">Pesan Sekarang</button>
+    </form>
+    
+    <hr>
+    
+    <h2>Atau Test dengan Link Langsung</h2>
+    <a href="<?= base_url('admin/test_pesan') ?>">Klik untuk test pesanan otomatis</a>
+</body>
+</html>

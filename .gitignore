@@ -1,0 +1,35 @@
+# Environment
+.env
+
+# Dependencies
+/vendor/
+/node_modules/
+/ngrok
+
+# Writable runtime data
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/debugbar/*
+!/writable/cache/.gitkeep
+!/writable/logs/.gitkeep
+!/writable/session/.gitkeep
+!/writable/debugbar/.gitkeep
+
+# User uploads (keep the folder, ignore the contents)
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/menu/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing
+/tests/coverage/
+.phpunit.result.cache
+
+# Logs
+*.log
