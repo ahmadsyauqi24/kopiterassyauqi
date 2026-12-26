@@ -5,6 +5,9 @@ shop, built on the [CodeIgniter 4](https://codeigniter.com) PHP framework.
 Customers browse the menu and pay online (Midtrans), while staff manage
 orders, inventory, and reports from role-based dashboards.
 
+**Portfolio preview:** [Customer menu](https://ahmadsyauqi24.github.io/kopiterassyauqi/menu.html) · [Owner dashboard](https://ahmadsyauqi24.github.io/kopiterassyauqi/owner.html).
+These static previews use sample data and do not create orders or process payments.
+
 ## Features
 
 - **Customer-facing ordering** — digital menu, cart, and Midtrans Snap
